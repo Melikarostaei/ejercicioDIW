@@ -43,7 +43,6 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
   padding: 8px 40px;
 }
 
@@ -53,21 +52,21 @@ body {
   border-radius: 50%;
   object-fit: cover;
   flex-shrink: 0;
+  margin-right: 16px;
 }
 
 nav {
   display: flex;
   align-items: center;
-  justify-content: space-evenly;
+  justify-content: space-around;
   flex: 1;
-  gap: 16px;
   flex-wrap: wrap;
 }
 
 nav div {
  display: flex;
   align-items: center;
-  gap: 5px;
+  margin: 4px 10px;
   color: black;
   font-size: 0.9rem;
   cursor: pointer;
@@ -84,8 +83,8 @@ nav div:hover span {
  position: relative;
   display: flex;
   align-items: center;
-  gap: 6px;
   padding: 4px 8px;
+  margin-left: 12px;
   cursor: pointer;
   flex-shrink: 0;
 }
@@ -95,6 +94,7 @@ nav div:hover span {
   height: 16px;
   border-radius: 0;
   object-fit: cover;
+  margin-right: 6px;
 }
 
 .idioma a {
@@ -124,7 +124,6 @@ nav div:hover span {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
   padding: 8px 12px;
 }
 
@@ -132,6 +131,7 @@ nav div:hover span {
   width: 20px;
   height: 14px;
   object-fit: cover;
+  margin-right: 8px;
 }
 
 .opcion_idioma a {
@@ -144,12 +144,283 @@ nav div:hover span {
   background-color: #68C0B2;
 }
 
+aside {
+  grid-area: sidebar;
+  background-color: #d6d8db;
+  color: black;
+  padding: 16px 10px;
+}
+
+.contendor_lugares {
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.contendor_lugares h3 {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.contendor_lugares ul {
+  list-style: none;
+}
+
+.contendor_lugares li {
+  font-size: 0.85rem;
+  padding: 2px 0;
+  cursor: pointer;
+}
+
+.contendor_lugares li:hover {
+  text-decoration: underline;
+}
+
 .contenedor_main1 {
   grid-area: main1;
+  padding: 20px;
+  background-color: white;
+}
+
+.contenedor_main1_1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.contenedor_promocion {
+  flex: 1;
+  min-width: 260px;
+  margin-right: 20px;
+  margin-bottom: 12px;
+}
+
+.contenedor_promocion h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 8px;
+}
+
+.contenedor_promocion p {
+  font-size: 1rem;
+  color: black;
+  margin-bottom: 14px;
+}
+
+.contenedor_promocion button {
+  background-color: #68C0B2;
+  color: black;
+  font-weight: bold;
+  font-size: 0.95rem;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contenedor_promocion button:hover {
+  color: white;
+}
+
+.contenedor_main1_1 video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.contenedor_main1_2 {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: white;
+}
+
+.tabs {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #cccccc;
+  margin-bottom: 16px;
+}
+
+.tab {
+  padding: 8px 14px;
+  margin-right: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: black;
+  cursor: pointer;
+}
+
+.tab.active,
+.tab:hover {
+  background-color: #68C0B2;
+  color: white;
+  border-radius: 6px 6px 0 0;
+}
+
+.formulario {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.item_formulario {
+  display: flex;
+  flex-direction: column;
+  margin: 6px 10px 6px 0;
+}
+
+.item_formulario label {
+  font-size: 0.85rem;
+  font-weight: bold;
+  margin-bottom: 4px;
+  color: black;
+}
+
+.item_formulario input,
+.item_formulario select {
+  padding: 8px 10px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  color: black;
+  background-color: white;
+}
+
+.boton_formulario {
+  background-color: #68C0B2;
+  color: black;
+  font-weight: bold;
+  font-size: 0.95rem;
+  padding: 9px 18px;
+  border: none;
+  border-radius: 4px;
+  margin: 6px 0;
+  cursor: pointer;
+}
+
+.boton_formulario:hover {
+  color: white;
 }
 
 .contenedor_main2 {
   grid-area: main2;
+  padding: 20px;
+  background-color: white;
+}
+
+.contenedor_main2 h2 {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 16px;
+}
+
+.contenedor_main2_1 {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: stretch;
+}
+
+.tarjeta {
+  width: 270px;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  background-color: white;
+  margin: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenido_tarjeta {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.tarjeta h3 {
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 6px;
+}
+
+.detalles {
+  font-size: 0.85rem;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.oferta {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: black;
+  background-color: #f7e84b;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
+
+.flash {
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: white;
+  background-color: black;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-bottom: 6px;
+}
+
+.precio_antiguo {
+  font-size: 0.85rem;
+  color: #555555;
+  text-decoration: line-through;
+  margin-bottom: 4px;
+}
+
+.precio_nuevo {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+.precio_nuevo p {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: black;
+}
+
+.precio_nuevo button {
+  background-color: #68C0B2;
+  color: black;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.precio_nuevo button:hover {
+  color: white;
 }
 
 footer {
