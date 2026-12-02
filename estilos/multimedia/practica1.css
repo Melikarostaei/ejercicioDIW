@@ -69,7 +69,6 @@ nav div {
   margin: 4px 10px;
   color: black;
   font-size: 0.9rem;
-  cursor: pointer;
 }
 
 nav div:hover,
@@ -83,18 +82,18 @@ nav div:hover span {
  position: relative;
   display: flex;
   align-items: center;
-  padding: 4px 8px;
+  padding: 4px 10px;
   margin-left: 12px;
-  cursor: pointer;
+  border-radius: 6px;
   flex-shrink: 0;
 }
 
 .idioma img {
-  width: 24px;
-  height: 16px;
-  border-radius: 0;
+ width: 24px;
+  height: 24px;
+  border-radius: 50%;
   object-fit: cover;
-  margin-right: 6px;
+  margin-right: 8px;
 }
 
 .idioma a {
@@ -110,9 +109,10 @@ nav div:hover span {
   top: 100%;
   right: 0;
   background-color: white;
-  border: 1px solid #cccccc;
+  border: 3px solid #68C0B2;
+  border-radius: 6px;
   min-width: 150px;
-  z-index: 10;
+  margin-top: 4px;
 }
 
 .idioma:hover .menu_idiomas {
@@ -146,7 +146,7 @@ nav div:hover span {
 
 aside {
   grid-area: sidebar;
-  background-color: #d6d8db;
+  background-color: lightgray;
   color: black;
   padding: 16px 10px;
 }
@@ -168,7 +168,6 @@ aside {
 .contendor_lugares li {
   font-size: 0.85rem;
   padding: 2px 0;
-  cursor: pointer;
 }
 
 .contendor_lugares li:hover {
@@ -177,7 +176,7 @@ aside {
 
 .contenedor_main1 {
   grid-area: main1;
-  padding: 20px;
+  padding: 20px 28px;
   background-color: white;
 }
 
@@ -191,34 +190,35 @@ aside {
 }
 
 .contenedor_promocion {
-  flex: 1;
-  min-width: 260px;
-  margin-right: 20px;
-  margin-bottom: 12px;
+  width: 38%;
+  min-width: 280px;
+  text-align: center;
+  padding: 16px 20px;
+  margin-right: 16px;
 }
 
 .contenedor_promocion h2 {
-  font-size: 1.5rem;
+  font-size: 1.9rem;
   font-weight: bold;
   color: black;
-  margin-bottom: 8px;
+  margin-bottom: 16px;
 }
 
 .contenedor_promocion p {
-  font-size: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.4;
   color: black;
-  margin-bottom: 14px;
+  margin-bottom: 22px;
 }
 
 .contenedor_promocion button {
   background-color: #68C0B2;
   color: black;
   font-weight: bold;
-  font-size: 0.95rem;
-  padding: 10px 18px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
+  font-size: 0.9rem;
+  padding: 10px 20px;
+  border: 1px outset black;
+  border-radius: 20px;
 }
 
 .contenedor_promocion button:hover {
@@ -226,41 +226,58 @@ aside {
 }
 
 .contenedor_main1_1 video {
+  width: 60%;
   max-width: 100%;
-  height: auto;
-  border-radius: 8px;
+  height: 40%;
+  border: 5px solid #68C0B2;
+  border-radius: 10px;
+  background-color: white;
+  padding: 4px;
 }
 
 .contenedor_main1_2 {
-  border: 1px solid #cccccc;
-  border-radius: 8px;
-  padding: 16px;
-  background-color: white;
+  border-radius: 10px;
+  padding: 16px 24px 20px 24px;
+  background-color: lightgray;
 }
 
 .tabs {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  border-bottom: 1px solid #cccccc;
+  justify-content: space-around;
+  align-items: center;
+  padding-bottom: 4px;
   margin-bottom: 16px;
 }
 
 .tab {
-  padding: 8px 14px;
-  margin-right: 6px;
+ display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px 14px 8px 14px;
+  margin: 0 6px;
   font-size: 0.9rem;
   font-weight: bold;
-  color: black;
-  cursor: pointer;
+  color: #777777;
+  border-bottom: 3px solid transparent;
 }
 
-.tab.active,
-.tab:hover {
-  background-color: #68C0B2;
-  color: white;
-  border-radius: 6px 6px 0 0;
+.tab .material-symbols-outlined {
+  font-size: 1.15rem;
+  margin-right: 6px;
 }
+
+.tab.active {
+  color: black;
+  border-bottom: 3px solid #2aa1d3;
+}
+
+.tab:hover {
+  color: black;
+  border-bottom: 3px solid #2aa1d3;
+}
+
 
 .formulario {
   display: flex;
@@ -273,21 +290,23 @@ aside {
 .item_formulario {
   display: flex;
   flex-direction: column;
-  margin: 6px 10px 6px 0;
+  margin: 4px 10px 4px 0;
+  flex: 1;
+  min-width: 140px;
 }
 
 .item_formulario label {
   font-size: 0.85rem;
-  font-weight: bold;
-  margin-bottom: 4px;
   color: black;
+  margin-bottom: 5px;
+  text-align: center;
 }
 
 .item_formulario input,
 .item_formulario select {
   padding: 8px 10px;
   border: 1px solid #cccccc;
-  border-radius: 4px;
+  border-radius: 14px;
   font-size: 0.9rem;
   color: black;
   background-color: white;
@@ -299,10 +318,9 @@ aside {
   font-weight: bold;
   font-size: 0.95rem;
   padding: 9px 18px;
-  border: none;
-  border-radius: 4px;
+  border: 1px outset black;
+  border-radius: 16px;
   margin: 6px 0;
-  cursor: pointer;
 }
 
 .boton_formulario:hover {
@@ -311,31 +329,40 @@ aside {
 
 .contenedor_main2 {
   grid-area: main2;
-  padding: 20px;
+  padding: 16px 24px 24px 24px;
   background-color: white;
+  background-image: url("fondo_main.jpg");
+  background-repeat: no-repeat;
+  background-position: left bottom;
+  background-size: cover;
 }
 
 .contenedor_main2 h2 {
-  font-size: 1.4rem;
-  font-weight: bold;
+  background-color: #68C0B2;
   color: black;
-  margin-bottom: 16px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-align: center;
+  padding: 6px 12px;
+  margin-bottom: 18px;
 }
 
 .contenedor_main2_1 {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
-  justify-content: space-around;
+  justify-content: flex-start;
   align-items: stretch;
+  margin-left: 440px;
+  max-width: 820px;
 }
 
 .tarjeta {
-  width: 270px;
-  border: 1px solid #cccccc;
-  border-radius: 8px;
+  width: 245px;
+  border: 1px solid #d9d9d9;
+  border-radius: 10px;
   background-color: white;
-  margin: 10px;
+  margin: 0 12px 20px 12px;
   padding: 12px;
   display: flex;
   flex-direction: column;
@@ -345,78 +372,94 @@ aside {
   display: flex;
   flex-direction: column;
   height: 100%;
+  padding: 0;
 }
 
 .tarjeta img {
   width: 100%;
-  height: 160px;
+  height: 135px;
   object-fit: cover;
-  border-radius: 6px;
-  margin-bottom: 10px;
+  border-radius: 10px 10px 0 0;
+  margin: 0;
 }
 
 .tarjeta h3 {
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: bold;
-  color: black;
-  margin-bottom: 6px;
+  color: #45a29e;
+  text-align: center;
+  margin: 10px 10px 6px 10px;
 }
 
 .detalles {
-  font-size: 0.85rem;
-  color: black;
-  margin-bottom: 10px;
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: #555555;
+  text-align: left;
+  margin: 0 10px 10px 10px;
 }
 
 .oferta {
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: bold;
-  color: black;
-  background-color: #f7e84b;
-  padding: 4px 8px;
-  border-radius: 4px;
-  margin-bottom: 4px;
+  color: #d9381e;
+  text-align: center;
+  margin: 0 10px 4px 10px;
 }
 
 .flash {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: bold;
-  color: white;
-  background-color: black;
-  padding: 3px 8px;
-  border-radius: 4px;
-  margin-bottom: 6px;
+  color: black;
+  text-align: right;
+  margin: 0 10px 4px 10px;
 }
 
 .precio_antiguo {
-  font-size: 0.85rem;
-  color: #555555;
+  display: block;
+  font-size: 0.8rem;
+  color: #888888;
   text-decoration: line-through;
-  margin-bottom: 4px;
+  text-align: right;
+  margin: 0 10px 8px 10px;
 }
 
 .precio_nuevo {
   display: flex;
   flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
+  justify-content: flex-end;
+  align-items: stretch;
   margin-top: auto;
+  margin-right: 0;
+  margin-bottom: 0;
   padding-top: 8px;
+  
 }
 
-.precio_nuevo p {
-  font-size: 1.1rem;
-  font-weight: bold;
-  color: black;
-}
-
+.precio_nuevo p,
 .precio_nuevo button {
   background-color: #68C0B2;
   color: black;
+  font-weight: bold;
+  font-size: 0.9rem;
+  padding: 8px 12px;
   border: none;
-  border-radius: 4px;
-  padding: 6px 10px;
-  cursor: pointer;
+}
+
+.precio_nuevo p {
+  border-radius: 8px 0 0 0;
+  margin: 0 2px 0 0;
+  display: flex;
+  align-items: center;
+}
+
+.precio_nuevo button {
+  border-radius: 0 0 8px 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 10px;
 }
 
 .precio_nuevo button:hover {
@@ -425,4 +468,68 @@ aside {
 
 footer {
   grid-area: footer;
+  background-color: #68C0B2;
+  background-image: url("fondo_cabecera.png");
+  background-repeat: repeat;
+  background-position: top left;
+  color: black;
+  padding: 20px 32px 14px 32px;
+}
+
+.contenedor_footer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: flex-start;
+  margin-bottom: 18px;
+}
+
+.contenedor_footer img {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: white;
+  margin: 0 20px 12px 0;
+  flex-shrink: 0;
+}
+
+.enlaces_footer {
+  text-align: center;
+  margin: 0 20px 12px 20px;
+}
+
+.enlaces_footer h4 {
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: black;
+  margin-bottom: 8px;
+}
+
+.enlaces_footer ul {
+  list-style: none;
+}
+
+.enlaces_footer li {
+  margin-bottom: 4px;
+}
+
+.enlaces_footer a {
+  font-size: 0.85rem;
+  color: black;
+  text-decoration: none;
+}
+
+.enlaces_footer a:hover {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer_bottom {
+  text-align: center;
+  font-size: 0.85rem;
+  color: black;
+  border-top: 1px solid black;
+  padding-top: 12px;
 }
